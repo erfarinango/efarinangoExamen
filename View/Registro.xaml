@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="efarinangoExamen.View.Registro"
+             Title="Registro">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="15">
+
+            <!-- Usuario conectado -->
+            <Label x:Name="lblUsuarioConectado"
+                   FontSize="16"
+                   HorizontalOptions="Center"
+                   Style="{StaticResource LabelStyle}" />
+
+            <!-- Título -->
+            <Label Text="REGISTRO"
+                   TextColor="Blue"
+                   FontSize="22"
+                   HorizontalOptions="Center"
+                   FontAttributes="Bold" />
+
+            <!-- Grid 2x3 -->
+            <Grid RowDefinitions="Auto,Auto" ColumnDefinitions="Auto,*,Auto,Auto">
+                <Label Text="Nombre" Grid.Row="0" Grid.Column="0" VerticalOptions="Center" />
+                <Entry x:Name="txtNombre" Grid.Row="0" Grid.Column="1" Placeholder="Ingrese nombre" />
+
+                <Label Text="Apellido" Grid.Row="0" Grid.Column="2" VerticalOptions="Center" />
+                <Entry x:Name="txtApellido" Grid.Row="0" Grid.Column="3" Placeholder="Ingrese apellido" />
+
+                <Label Text="Voltiamperio VA" Grid.Row="1" Grid.Column="0" VerticalOptions="Center" />
+                <Picker x:Name="pickerVA" Title="Seleccionar VA" Grid.Row="1" Grid.Column="1" Grid.ColumnSpan="3">
+                    <Picker.ItemsSource>
+                        <x:Array Type="{x:Type x:String}">
+                            <x:String>500</x:String>
+                            <x:String>750</x:String>
+                            <x:String>1000</x:String>
+                        </x:Array>
+                    </Picker.ItemsSource>
+                </Picker>
+            </Grid>
+
+            <!-- Grid 4x2 -->
+            <Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto" ColumnDefinitions="Auto,*">
+                <Label Text="Fecha" Grid.Row="0" Grid.Column="0" VerticalOptions="Center" />
+                <DatePicker x:Name="datePicker" Grid.Row="0" Grid.Column="1" />
+
+                <Label Text="Ciudad" Grid.Row="1" Grid.Column="0" VerticalOptions="Center" />
+                <Picker x:Name="pickerCiudad" Title="Seleccionar ciudad" Grid.Row="1" Grid.Column="1">
+                    <Picker.ItemsSource>
+                        <x:Array Type="{x:Type x:String}">
+                            <x:String>Quito</x:String>
+                            <x:String>Guayaquil</x:String>
+                            <x:String>Cuenca</x:String>
+                        </x:Array>
+                    </Picker.ItemsSource>
+                </Picker>
+
+                <Label Text="Monto Inicial" Grid.Row="2" Grid.Column="0" VerticalOptions="Center" />
+                <Entry x:Name="txtMontoInicial" Grid.Row="2" Grid.Column="1" Keyboard="Numeric" IsReadOnly="True"
+                       Text="45" />
+
+                <Button Text="Calcular Pago mensual"
+                        Grid.Row="3" Grid.ColumnSpan="2"
+                        Clicked="OnCalcularClicked"
+                        BackgroundColor="#512BD4"
+                        TextColor="White"
+                        Style="{StaticResource ButtonStyle}" />
+
+                <Label Text="Cuota mensual:" Grid.Row="4" Grid.Column="0" VerticalOptions="Center" />
+                <Entry x:Name="txtCuotaMensual" Grid.Row="4" Grid.Column="1" IsReadOnly="True" />
+            </Grid>
+
+            <!-- Botones -->
+            <HorizontalStackLayout HorizontalOptions="Center" Spacing="20">
+                <Button Text="Ver Resumen"
+                        Clicked="OnVerResumenClicked"
+                        BackgroundColor="Green"
+                        TextColor="White"
+                        Style="{StaticResource ButtonStyle}" />
+                <Button Text="Acerca de"
+                        Clicked="OnAcercaDeClicked"
+                        BackgroundColor="Gray"
+                        TextColor="White"
+                        Style="{StaticResource ButtonStyle}" />
+            </HorizontalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

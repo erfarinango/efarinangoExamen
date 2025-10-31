@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="efarinangoExamen.View.Login"
+             Title="Login">
+    <Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto" ColumnDefinitions="*,*">
+        <!-- Logo -->
+        <Image Source="logo.jpg"
+               HeightRequest="120"
+               HorizontalOptions="Center"
+               Grid.Row="0" Grid.ColumnSpan="2" />
+
+        <!-- Título -->
+        <Label Text="LOGIN UPS"
+               TextColor="Red"
+               FontSize="20"
+               HorizontalOptions="Center"
+               Grid.Row="1" Grid.ColumnSpan="2" />
+
+        <!-- Usuario -->
+        <Label Text="USUARIO" Grid.Row="2" Grid.Column="0" VerticalOptions="Center" />
+        <Entry x:Name="txtUsuario" Grid.Row="2" Grid.Column="1" Placeholder="usuario" />
+
+        <!-- Contraseña -->
+        <Label Text="CONTRASEÑA" Grid.Row="3" Grid.Column="0" VerticalOptions="Center" />
+        <Entry x:Name="txtContrasena" IsPassword="True" Grid.Row="3" Grid.Column="1" Placeholder="contraseña" />
+
+        <!-- Botón -->
+        <Button Text="Iniciar Sesión"
+                Grid.Row="4" Grid.ColumnSpan="2"
+                HorizontalOptions="Center"
+                BackgroundColor="#512BD4"
+                TextColor="White"
+                CornerRadius="10"
+                Clicked="OnLoginClicked"
+                Style="{StaticResource ButtonStyle}" />
+    </Grid>
+</ContentPage>

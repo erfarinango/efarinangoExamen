@@ -1,0 +1,27 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "efarinangoExamen", "efarinangoExamen.csproj", "{FA21CD33-2FF8-427B-9AD8-27B830547C67}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FA21CD33-2FF8-427B-9AD8-27B830547C67}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FA21CD33-2FF8-427B-9AD8-27B830547C67}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FA21CD33-2FF8-427B-9AD8-27B830547C67}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{FA21CD33-2FF8-427B-9AD8-27B830547C67}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FA21CD33-2FF8-427B-9AD8-27B830547C67}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FA21CD33-2FF8-427B-9AD8-27B830547C67}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DB1B027A-319F-4A1A-8392-7B137BD2F0C4}
+	EndGlobalSection
+EndGlobal
